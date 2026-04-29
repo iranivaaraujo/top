@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas Secretas • Achadinhos Imperdíveis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap');
+        
+        :root {
+            --primary: #E11D48;
+        }
+        
+        * {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 200ms;
+        }
+        
+        .logo-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #E11D48 0%, #7C3AED 100%);
+        }
+        
+        .floating-btn {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .ai-badge {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.85; }
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 font-sans">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-4">
+                <div class="flex items-center gap-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-rose-500 to-violet-600 rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-inner">🔥</div>
+                    <h1 class="logo-font text-3xl font-bold tracking-tighter text-[#E11D48]">Ofertas Secretas</h1>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium text-zinc-700">
+                <a href="#" class="hover:text-rose-600 flex items-center gap-1"><i class="fa-solid fa-fire"></i> Ofertas do Dia</a>
+                <a href="#" class="hover:text-rose-600">Categorias</a>
+                <a href="#" class="hover:text-rose-600">Melhores Achados</a>
+            </div>
+
+            <a href="https://chat.whatsapp.com/F9Jma6QFn481vxwRGADHNm" 
+               target="_blank"
+               class="flex items-center gap-x-2 bg-[#25D366] hover:bg-[#20BA5C] text-white px-7 py-3.5 rounded-2xl font-semibold shadow-lg text-sm">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                <span>ENTRAR NO GRUPO</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg text-white pt-20 pb-28">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-5 py-2 rounded-3xl text-sm font-medium">
+                    <span class="relative flex h-3 w-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                    </span>
+                    +4.872 pessoas online agora
+                </div>
+
+                <h1 class="text-5xl md:text-6xl font-bold leading-none tracking-tighter logo-font">
+                    Os achadinhos mais <span class="text-amber-300">secretos</span> do Brasil
+                </h1>
+
+                <p class="text-2xl text-white/90 max-w-md">
+                    Promoções que duram poucos minutos. <br>
+                    <span class="font-semibold">Só quem está no grupo pega!</span>
+                </p>
+
+                <a href="https://chat.whatsapp.com/F9Jma6QFn481vxwRGADHNm" 
+                   target="_blank"
+                   class="inline-flex items-center justify-center gap-x-4 bg-white text-[#E11D48] hover:bg-amber-100 px-12 py-7 rounded-3xl text-2xl font-bold shadow-2xl shadow-rose-500/50 hover:scale-105 active:scale-95">
+                    <i class="fa-brands fa-whatsapp text-5xl"></i>
+                    ENTRAR NO GRUPO AGORA
+                </a>
+
+                <div class="flex flex-wrap gap-x-8 gap-y-3 text-sm">
+                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-green-300"></i> Preços imbatíveis</div>
+                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-green-300"></i> Atualizações em tempo real</div>
+                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-green-300"></i> Sem spam</div>
+                </div>
+            </div>
+
+            <div class="relative hidden md:block">
+                <div class="bg-white/10 backdrop-blur-3xl border border-white/30 rounded-3xl p-8 shadow-2xl">
+                    <div class="bg-white rounded-3xl p-6 text-zinc-900">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 bg-gradient-to-br from-rose-500 to-violet-600 text-white rounded-2xl flex items-center justify-center text-xl">🔥</div>
+                                <div>
+                                    <p class="font-bold">Ofertas Secretas 1</p>
+                                    <p class="text-emerald-600 text-xs">• 1.247 membros online</p>
+                                </div>
+                            </div>
+                            <div class="bg-emerald-100 text-emerald-700 text-xs px-5 py-1 rounded-3xl font-bold">AO VIVO</div>
+                        </div>
+                        
+                        <div class="space-y-5">
+                            <div class="flex gap-4 bg-zinc-100 p-4 rounded-2xl">
+                                <span class="text-4xl">🎧</span>
+                                <div>
+                                    <p class="font-semibold">AirPods Pro Clone • R$ 67 (era R$ 289)</p>
+                                    <p class="text-xs text-emerald-600">Acaba em 12 minutos • 143 vendidos</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 bg-zinc-100 p-4 rounded-2xl">
+                                <span class="text-4xl">👟</span>
+                                <div>
+                                    <p class="font-semibold">Tênis Nike Dunk Low • R$ 119</p>
+                                    <p class="text-xs text-emerald-600">Estoque limitado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="absolute -top-4 -right-6 bg-white text-rose-600 px-8 py-4 rounded-3xl shadow-2xl font-bold text-xl rotate-12 flex items-center gap-2">
+                    <i class="fa-solid fa-bolt"></i> 
+                    HOJE TEM MUITO
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://chat.whatsapp.com/F9Jma6QFn481vxwRGADHNm" 
+       target="_blank"
+       class="floating-btn fixed bottom-8 right-8 bg-[#25D366] w-20 h-20 rounded-3xl flex items-center justify-center text-5xl shadow-2xl shadow-emerald-500/50 z-50 hover:scale-110">
+        <i class="fa-brands fa-whatsapp text-white"></i>
+    </a>
+
+    <!-- SEÇÃO ATUALIZADA: ACHADINHOS QUENTES AGORA (sem fotos de produtos) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-rose-100 to-violet-100 text-rose-600 rounded-3xl text-sm font-semibold ai-badge">
+                    <i class="fa-solid fa-robot text-xl"></i>
+                    TECNOLOGIA IA EXCLUSIVA
+                </span>
+                <h2 class="text-4xl font-bold mt-6">Achadinhos quentes agora 🔥</h2>
+                <p class="text-xl text-zinc-600 max-w-2xl mx-auto mt-4">
+                    Nosso sistema de Inteligência Artificial vasculha milhares de lojas (Shopee, Amazon, Mercado Livre e mais) 
+                    em tempo real e encontra os melhores preços do Brasil.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-gradient-to-br from-zinc-900 to-black text-white rounded-3xl p-12 shadow-2xl">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <div class="w-12 h-12 bg-emerald-500/20 text-emerald-400 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">⚡</div>
+                            <div>
+                                <h3 class="font-semibold text-2xl">Falha de preço imediata</h3>
+                                <p class="text-zinc-400 mt-2">Assim que um produto sofre queda de preço ou aparece um cupom forte, nossa IA detecta em segundos e posta no grupo.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-5">
+                            <div class="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">🔍</div>
+                            <div>
+                                <h3 class="font-semibold text-2xl">Busca 24h por dia</h3>
+                                <p class="text-zinc-400 mt-2">Enquanto você dorme, a IA continua trabalhando e separando apenas os achados com desconto acima de 50%.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <div class="w-12 h-12 bg-sky-500/20 text-sky-400 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">🎟️</div>
+                            <div>
+                                <h3 class="font-semibold text-2xl">Melhores cupons automáticos</h3>
+                                <p class="text-zinc-400 mt-2">Cupons exclusivos, cashback e links diretos são enviados automaticamente no grupo.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-5">
+                            <div class="w-12 h-12 bg-violet-500/20 text-violet-400 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">🚀</div>
+                            <div>
+                                <h3 class="font-semibold text-2xl">Compras em tempo recorde</h3>
+                                <p class="text-zinc-400 mt-2">As promoções duram pouco. Quem está no grupo sempre compra primeiro e com o melhor preço.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center border-t border-white/20 pt-10">
+                    <a href="https://chat.whatsapp.com/F9Jma6QFn481vxwRGADHNm" 
+                       target="_blank"
+                       class="inline-flex items-center gap-x-4 bg-white text-black hover:bg-amber-100 px-10 py-6 rounded-3xl text-2xl font-bold shadow-2xl">
+                        <i class="fa-brands fa-whatsapp text-4xl text-[#25D366]"></i>
+                        QUERO RECEBER OS ACHADOS DA IA AGORA
+                    </a>
+                    <p class="text-zinc-400 text-sm mt-6">+18.000 membros já estão aproveitando os descontos automáticos</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-10 text-zinc-500 text-sm flex items-center justify-center gap-2">
+                <i class="fa-solid fa-shield-halved"></i>
+                Sistema 100% automático • Sem propaganda • Apenas achadinhos reais
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-24 hero-bg text-white text-center">
+        <div class="max-w-xl mx-auto px-6">
+            <h2 class="text-5xl font-bold mb-6">Não fique de fora dos melhores preços</h2>
+            <p class="text-2xl mb-10">Deixe nossa IA trabalhar por você. As ofertas chegam direto no seu WhatsApp.</p>
+            
+            <a href="https://chat.whatsapp.com/F9Jma6QFn481vxwRGADHNm" 
+               target="_blank"
+               class="inline-flex items-center gap-x-5 bg-white text-[#E11D48] text-3xl font-bold px-16 py-8 rounded-3xl hover:scale-105 shadow-2xl">
+                <i class="fa-brands fa-whatsapp text-5xl"></i>
+                ENTRAR NO GRUPO OFERTAS SECRETAS
+            </a>
+            
+            <p class="mt-8 text-white/80">Link privado • Ofertas exclusivas • Atualização constante</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center mb-8">
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 bg-gradient-to-br from-rose-500 to-violet-600 rounded-2xl flex items-center justify-center text-white text-2xl font-bold">🔥</div>
+                    <span class="logo-font text-3xl font-bold">Ofertas Secretas</span>
+                </div>
+            </div>
+            <p class="text-zinc-400">© 2026 Ofertas Secretas • Todos os achadinhos reunidos em um só lugar</p>
+        </div>
+    </footer>
+
+    <script>
+        console.log("%c✅ Página Ofertas Secretas atualizada com sucesso!", "color:#E11D48; font-size:16px; font-weight:bold");
+        console.log("✅ Seção 'Achadinhos quentes agora' substituída por explicação completa do sistema de IA.");
+    </script>
+</body>
+</html>
